@@ -19,7 +19,7 @@
             "open_issues": 631,
             "owner": "biopython",
             "repo": "biopython",
-            "stars": 5281,
+            "stars": 5282,
             "topics": [
               "bioinformatics",
               "biopython",
@@ -50,7 +50,7 @@
             "open_issues": 59,
             "owner": "allenai",
             "repo": "scispacy",
-            "stars": 2002,
+            "stars": 2003,
             "topics": [
               "bioinformatics",
               "biomedical",
@@ -174,10 +174,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-23T21:28:33Z",
-                "open_issues": 322,
+                "open_issues": 323,
                 "owner": "MIT-LCP",
                 "repo": "mimic-code",
-                "stars": 3447,
+                "stars": 3449,
                 "topics": [
                   "critical-care",
                   "icu",
@@ -473,7 +473,7 @@
                 "open_issues": 60,
                 "owner": "allenai",
                 "repo": "scibert",
-                "stars": 1717,
+                "stars": 1718,
                 "topics": [
                   "bert",
                   "nlp",
@@ -707,7 +707,7 @@
                 "open_issues": 2,
                 "owner": "allenai",
                 "repo": "cord19",
-                "stars": 192,
+                "stars": 191,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:10:31.776Z"
@@ -767,7 +767,7 @@
             "open_issues": 89,
             "owner": "OHDSI",
             "repo": "CommonDataModel",
-            "stars": 1103,
+            "stars": 1102,
             "topics": []
           },
           "first_seen": "2026-08-28T20:10:31.776Z"
@@ -784,7 +784,7 @@
             "id": 112995625,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T03:56:03Z",
+            "last_commit": "2026-11-29T06:43:46Z",
             "open_issues": 211,
             "owner": "biolink",
             "repo": "biolink-model",
@@ -837,7 +837,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:48:12.295Z",
+    "last_updated": "2026-11-29T16:53:58.933Z",
     "original_repository_info": {
       "archived": false,
       "description": "🧫 A curated list of resources relevant to doing Biomedical Information Extraction (including BioNLP)",
